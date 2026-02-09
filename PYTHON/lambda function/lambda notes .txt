@@ -1,0 +1,8 @@
+What is a lambda function?
+A lambda function is a small anonymous function (i.e., it doesn’t need a name). It's used when you need a short function for a short period.
+
+🔸 Syntax:
+lambda arguments: expression
+
+It can take any number of arguments, but only one expression.
+
